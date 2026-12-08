@@ -45,7 +45,13 @@ Default Windows plugin directory:
 C:\Program Files (x86)\Steam\millennium\plugins\
 ```
 
-If Steam is installed elsewhere, use its actual installation directory. On Linux, Millennium documents `~/.local/share/millennium/plugins/` as the plugin directory; this plugin has not yet been tested on Linux. See the [official directory reference](https://docs.steambrew.app/users/getting-started/structure).
+Default Linux plugin directory:
+
+```text
+~/.local/share/millennium/plugins/
+```
+
+If Steam or Millennium is installed elsewhere, use the actual plugin directory. See the [official directory reference](https://docs.steambrew.app/users/getting-started/structure).
 
 To update manually, exit Steam and replace the old `.star` package with the new one. To uninstall, disable the plugin, exit Steam and remove its `.star` file.
 
@@ -72,7 +78,11 @@ Translations are maintained in `frontend/locales.ts`. Translation feedback is we
 
 ## Compatibility and support
 
-The queue API and German desktop interface have been tested on Windows. The plugin relies on private Steam APIs and UI structure, which may change after Steam updates. Big Picture and Linux compatibility have not been verified. Button placement can vary by language and theme.
+- **Windows:** Download queueing and desktop UI tested.
+- **Linux:** Installation and desktop button display confirmed by a community tester.
+- **Steam Big Picture:** Not yet tested.
+
+The plugin relies on private Steam APIs and UI structure, which may change after Steam updates. Button placement can vary by language and theme.
 
 Please report bugs and suggestions through [Issues](https://github.com/DieserCoookie/SteamUpdateAll/issues).
 
