@@ -28,9 +28,28 @@ Steam Update All is an unofficial plugin for [Millennium](https://steambrew.app/
 
 ## Installation
 
-Requires Millennium 3.4 or newer. When a compiled release is available, download the .star package from [Releases](https://github.com/DieserCoookie/SteamUpdateAll/releases), install it in Millennium, enable Steam Update All and open Steam's Downloads page.
+### Install the prebuilt plugin (recommended)
 
-### Build from source
+**No Git, Bun, or compilation required.**
+
+1. Install [Millennium](https://steambrew.app/) 3.4 or newer.
+2. Open the [latest release](https://github.com/DieserCoookie/SteamUpdateAll/releases/latest) and download `steam-update-all.star` from the **Assets** section (not the source code ZIP).
+3. In Steam, open **Steam → Millennium → Plugins → Browse local files** to locate the plugin directory.
+4. Exit Steam completely, then copy `steam-update-all.star` into that directory. Do not extract the `.star` file.
+5. Start Steam, enable **Steam Update All** under Millennium → Plugins, save changes and restart Steam if prompted.
+6. Open Steam's Downloads page. The **Update all** button should now be available.
+
+Default Windows plugin directory:
+
+```text
+C:\Program Files (x86)\Steam\millennium\plugins\
+```
+
+If Steam is installed elsewhere, use its actual installation directory. On Linux, Millennium documents `~/.local/share/millennium/plugins/` as the plugin directory; this plugin has not yet been tested on Linux. See the [official directory reference](https://docs.steambrew.app/users/getting-started/structure).
+
+To update manually, exit Steam and replace the old `.star` package with the new one. To uninstall, disable the plugin, exit Steam and remove its `.star` file.
+
+### Build from source (developers only)
 
 Install [Bun](https://bun.sh/) and Millennium, then run:
 
